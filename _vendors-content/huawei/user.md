@@ -2,7 +2,10 @@
 manufacturer:
     - huawei
 
----
+---негр
+негр
+негр
+
 
 
 ### Smart Tune-up
